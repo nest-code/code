@@ -40,22 +40,22 @@ export const copy = {
 		}
 	},
 	id: {
-		nav: { about: 'Profil', work: 'Proyek', articles: 'Tulisan', stack: 'Keahlian', contact: 'Hubungi saya', lightTheme: 'Gunakan tema terang', darkTheme: 'Gunakan tema gelap' },
+		nav: { about: 'Profil', work: 'Proyek', articles: 'Tulisan', stack: 'Teknologi', contact: 'Hubungi saya', lightTheme: 'Gunakan tema terang', darkTheme: 'Gunakan tema gelap' },
 		home: {
 		eyebrow: 'PENGEMBANG PERANGKAT LUNAK',
-		heroTitle: 'Saya membuat aplikasi yang membantu pekerjaan sehari-hari.',
-		heroDescription: 'Saya mencari tahu kebutuhan penggunanya, merancang alurnya, lalu membangun aplikasi yang mudah dipakai.',
+		heroTitle: 'Saya membuat aplikasi untuk membantu pekerjaan sehari-hari.',
+		heroDescription: 'Saya pelajari dulu kebutuhan orang yang akan memakai aplikasi. Setelah itu, saya rapikan alurnya dan membangun aplikasinya.',
 		primaryCta: 'Lihat proyek', secondaryCta: 'Tentang saya', scroll: 'LIHAT PROYEK', visualCaption: 'Pahami prosesnya.\nBaru buat alatnya.',
-		aboutIndex: '01 / PROFIL', aboutKicker: 'Halo, saya pengembang perangkat lunak.', aboutTitle: 'Perangkat lunak seharusnya membantu pekerjaan.',
-		aboutBody: 'Saya suka merapikan proses yang terasa berbelit atau masih dikerjakan berulang kali. Biasanya saya mulai dengan memahami cara kerjanya, lalu mencari bagian yang bisa dibuat lebih sederhana.',
-		workIndex: '02 / PROYEK', workTitle: 'Proyek dan eksperimen.', workIntro: 'Beberapa rancangan untuk kebutuhan operasional yang berbeda.',
+		aboutIndex: '01 / PROFIL', aboutKicker: 'Halo, saya pengembang perangkat lunak.', aboutTitle: 'Perangkat lunak harus membantu pekerjaan.',
+		aboutBody: 'Saya tertarik pada pekerjaan yang berulang atau proses yang terasa berbelit. Saya pelajari alurnya, lalu mencari cara agar lebih mudah dijalankan.',
+		workIndex: '02 / PROYEK', workTitle: 'Proyek dan eksperimen.', workIntro: 'Beberapa rancangan untuk merapikan pekerjaan sehari-hari.',
 		projects: [
 			{ category: 'Operasional armada · Simulasi', title: 'TRACKFLEET', description: 'Konsep dasbor untuk melihat status kendaraan, riwayat rute, dan ringkasan perjalanan.', cta: 'Lihat proyek' },
 			{ category: 'Visi komputer · Simulasi', title: 'AUTOCOUNT VISION', description: 'Konsep pemantauan kamera dengan penanda kendaraan dan hitungan menurut jenisnya.', cta: 'Lihat proyek' },
 			{ category: 'Operasional terhubung · Simulasi', title: 'CHICKENHOUSE MANAGEMENT', description: 'Konsep pemantauan kondisi kandang, persediaan pakan, air, dan status harian.', cta: 'Lihat proyek' },
 			{ category: 'Otomatisasi kamera · Simulasi', title: 'CAMERA FLOW', description: 'Alur untuk mencatat kejadian kamera dan mengirim kabar lewat Telegram atau WhatsApp.', cta: 'Lihat proyek' },
 			{ category: 'Pencatatan dokumen · Simulasi', title: 'NOTARIS ARSIP', description: 'Konsep daftar arsip digital untuk mencatat dan mencari berkas kantor notaris.', cta: 'Lihat proyek' }
-		], concept: 'SIMULASI / DATA DEMO', showcaseNote: 'Kelima tampilan ini masih berupa demo portofolio. Belum terhubung ke perangkat, layanan pesan, atau arsip kantor sungguhan.',
+		], concept: 'DEMO / DATA CONTOH', showcaseNote: 'Semua tampilan ini masih demo. Belum terhubung ke perangkat, layanan pesan, atau arsip kantor.',
 		approachIndex: '03 / CARA KERJA', approachTitle: 'Mulai dari kebutuhan yang jelas.',
 		principles: [
 			{ title: 'Pahami alurnya.', description: 'Lihat dulu bagaimana pekerjaan dilakukan sekarang.' },
@@ -63,13 +63,13 @@ export const copy = {
 			{ title: 'Uji bagian penting.', description: 'Pastikan fungsi utama berjalan dan informasinya mudah ditemukan.' },
 			{ title: 'Perbaiki setelah dipakai.', description: 'Masukan pengguna membantu menentukan apa yang perlu dibenahi.' }
 		],
-		stackIndex: '04 / TEKNOLOGI', stackTitle: 'Teknologi yang saya pelajari.', stackBody: 'Beberapa alat yang saya pakai saat membuat proyek dan mencoba gagasan baru.', stackNote: 'Logo mengarah ke situs resmi masing-masing teknologi.',
+		stackIndex: '04 / TEKNOLOGI', stackTitle: 'Teknologi yang saya gunakan.', stackBody: 'Beberapa teknologi yang saya pakai untuk membuat proyek dan mencoba ide.', stackNote: 'Pilih logo untuk membuka situs resmi teknologinya.',
 		articlesIndex: '05 / TULISAN', articlesTitle: 'Tulisan dan catatan.', articlesLink: 'Lihat semua tulisan', articlesEmpty: 'Belum ada tulisan yang diterbitkan.', articlesOpen: 'Buka halaman tulisan',
 		contactIndex: '06 / KONTAK', contactEyebrow: 'ADA PEKERJAAN YANG INGIN DIRAPIKAN?', contactTitle: 'Ceritakan kebutuhan Anda.', contactCta: 'Chat lewat WhatsApp', whatsappPhone: '+62 812-2535-3640',
-		footer: 'Dibuat dengan rasa ingin tahu', backTop: 'Kembali ke atas', whatsappLabel: 'Hubungi saya lewat WhatsApp', whatsappMessage: 'Halo, saya menemukan situs Anda dan ingin membicarakan sebuah proyek.'
+		footer: 'Dibuat dengan teliti', backTop: 'Ke atas', whatsappLabel: 'Hubungi saya lewat WhatsApp', whatsappMessage: 'Halo, saya ingin bertanya tentang sebuah proyek.'
 		},
 		articles: {
-			title: 'Tulisan', description: 'Catatan tentang teknologi dan proses membangun perangkat lunak yang berguna.', back: 'Kembali ke beranda', emptyTitle: 'Belum ada tulisan.', emptyBody: 'Tulisan baru akan ditampilkan di halaman ini setelah diterbitkan.', allNotes: 'Semua tulisan',
+			title: 'Tulisan', description: 'Catatan seputar teknologi dan proses membuat perangkat lunak.', back: 'Kembali ke beranda', emptyTitle: 'Belum ada tulisan.', emptyBody: 'Tulisan baru akan muncul di halaman ini setelah diterbitkan.', allNotes: 'Semua tulisan',
 			notPublished: 'Tulisan ini belum tersedia.'
 		}
 	}

@@ -21,13 +21,13 @@
 </svelte:head>
 
 <main class="project-detail shell">
-	<a class="back-link" href="/#ruang-eksperimen">← {isId ? 'Kembali ke proyek' : 'Back to projects'}</a>
+	<a class="back-link" href="/#ruang-eksperimen">← {isId ? 'Semua proyek' : 'Back to projects'}</a>
 	<header class="project-hero">
 		<div class="project-hero-copy">
 			<p class="section-index">{isId ? project.idCategory : project.category} · {isId ? 'STUDI KONSEP' : 'CONCEPT STUDY'}</p>
 			<h1>{project.name}</h1>
 			<p class="project-tagline">{title}</p>
-			<div class="project-status"><span class="status-dot"></span>{isId ? 'SIMULASI — DATA DEMO' : 'SIMULATION — DEMO DATA'}</div>
+			<div class="project-status"><span class="status-dot"></span>{isId ? 'SIMULASI' : 'SIMULATION'} · {isId ? 'DATA CONTOH' : 'DEMO DATA'}</div>
 		</div>
 		<a class="button button-primary" href="#project-demo">{isId ? 'Lihat demo simulasi' : 'View simulated demo'} <span>↓</span></a>
 	</header>
@@ -54,10 +54,10 @@
 			</div>
 		</div>
 	</section>
-	<p class="demo-disclaimer"><span>i</span>{isId ? 'Pratinjau ini merupakan simulasi antarmuka dengan data contoh. Tidak terhubung ke perangkat, kamera, atau layanan operasional.' : 'This interface preview uses sample data. It is not connected to devices, cameras, or live operational services.'}</p>
+	<p class="demo-disclaimer"><span>i</span>{isId ? 'Angka di layar ini hanya contoh. Demo belum terhubung ke perangkat atau layanan operasional.' : 'Values shown here are samples. This demo is not connected to devices or live services.'}</p>
 
 	<section class="project-overview">
-		<div><p class="section-index">01 / {isId ? 'GAMBARAN PROYEK' : 'PROJECT OVERVIEW'}</p><h2>{isId ? 'Ringkasan' : 'Overview'}</h2></div>
+		<div><p class="section-index">01 / {isId ? 'RINGKASAN' : 'PROJECT OVERVIEW'}</p><h2>{isId ? 'Tentang proyek' : 'Overview'}</h2></div>
 		<div class="overview-copy"><p>{title}</p><div class="overview-meta"><div><small>{isId ? 'PERAN' : 'ROLE'}</small><b>{role}</b></div><div><small>{isId ? 'STATUS' : 'STATUS'}</small><b>{isId ? 'Konsep · simulasi' : 'Concept · simulation'}</b></div></div></div>
 	</section>
 
@@ -66,14 +66,14 @@
 		<article class="case-block"><p class="section-index">03 / {isId ? 'SOLUSI' : 'SOLUTION'}</p><h2>{isId ? 'Rancangan solusi.' : 'The approach.'}</h2><p>{solution}</p></article>
 	</section>
 
-	<section class="case-features"><div><p class="section-index">04 / {isId ? 'FITUR UTAMA' : 'KEY FEATURES'}</p><h2>{isId ? 'Fokus antarmuka.' : 'Interface focus.'}</h2></div><ul>{#each features as feature}<li><span>↗</span>{feature}</li>{/each}</ul></section>
+	<section class="case-features"><div><p class="section-index">04 / {isId ? 'FITUR' : 'KEY FEATURES'}</p><h2>{isId ? 'Yang bisa dilakukan.' : 'Interface focus.'}</h2></div><ul>{#each features as feature}<li><span>↗</span>{feature}</li>{/each}</ul></section>
 
-	<section class="tech-stack-section"><div><p class="section-index">05 / {isId ? 'TEKNOLOGI' : 'TECHNOLOGY STACK'}</p><h2>{isId ? 'Perangkat yang dipakai.' : 'Tools behind the concept.'}</h2><p>{isId ? 'Daftar ini menjelaskan teknologi untuk purwarupa portofolio, bukan integrasi operasional.' : 'These tools describe the portfolio prototype, not a live operational integration.'}</p></div><div class="tech-stack-list">{#each project.stack as technology, i}<div><span>0{i + 1}</span><b>{technology}</b><i>↗</i></div>{/each}</div></section>
+	<section class="tech-stack-section"><div><p class="section-index">05 / {isId ? 'TEKNOLOGI' : 'TECHNOLOGY STACK'}</p><h2>{isId ? 'Teknologi yang dipakai.' : 'Tools behind the concept.'}</h2><p>{isId ? 'Ini teknologi yang dipakai untuk membuat demo.' : 'These tools describe the portfolio prototype, not a live operational integration.'}</p></div><div class="tech-stack-list">{#each project.stack as technology, i}<div><span>0{i + 1}</span><b>{technology}</b><i>↗</i></div>{/each}</div></section>
 
-	<section class="architecture-section"><div><p class="section-index">06 / {isId ? 'ARSITEKTUR KONSEP' : 'CONCEPT ARCHITECTURE'}</p><h2>{isId ? 'Alur data yang direncanakan.' : 'Proposed data flow.'}</h2><p>{isId ? 'Diagram ini menjelaskan rancangan alur, bukan integrasi yang sudah berjalan.' : 'This diagram describes a proposed flow, not a live integration.'}</p></div><div class="architecture-flow"><div><small>01</small><b>{project.slug === 'trackfleet' ? (isId ? 'Perangkat kendaraan' : 'Vehicle device') : project.slug === 'autocount-vision' ? (isId ? 'Sumber kamera' : 'Camera source') : (isId ? 'Sensor kandang' : 'House sensors')}</b><span>{isId ? 'SUMBER DATA' : 'DATA SOURCE'}</span></div><i>→</i><div><small>02</small><b>{isId ? 'Layanan data' : 'Data service'}</b><span>{isId ? 'PEMROSESAN' : 'PROCESSING'}</span></div><i>→</i><div><small>03</small><b>{isId ? 'Dasbor operasional' : 'Operations dashboard'}</b><span>{isId ? 'TAMPILAN DEMO' : 'DEMO INTERFACE'}</span></div></div></section>
+	<section class="architecture-section"><div><p class="section-index">06 / {isId ? 'ALUR DATA' : 'CONCEPT ARCHITECTURE'}</p><h2>{isId ? 'Rancangan alur kerja.' : 'Proposed data flow.'}</h2><p>{isId ? 'Ini gambaran alur yang direncanakan. Belum ada layanan yang tersambung.' : 'This diagram describes a proposed flow, not a live integration.'}</p></div><div class="architecture-flow"><div><small>01</small><b>{project.slug === 'trackfleet' ? (isId ? 'Perangkat kendaraan' : 'Vehicle device') : project.slug === 'autocount-vision' ? (isId ? 'Sumber kamera' : 'Camera source') : project.slug === 'camera-flow' ? (isId ? 'Kamera' : 'Camera') : project.slug === 'notaris-arsip' ? (isId ? 'Berkas' : 'Documents') : (isId ? 'Sensor kandang' : 'House sensors')}</b><span>{isId ? 'SUMBER DATA' : 'DATA SOURCE'}</span></div><i>→</i><div><small>02</small><b>{isId ? 'Layanan data' : 'Data service'}</b><span>{isId ? 'PEMROSESAN' : 'PROCESSING'}</span></div><i>→</i><div><small>03</small><b>{isId ? 'Dasbor operasional' : 'Operations dashboard'}</b><span>{isId ? 'TAMPILAN DEMO' : 'DEMO INTERFACE'}</span></div></div></section>
 
-	<section class="case-features process-section"><div><p class="section-index">07 / {isId ? 'PROSES' : 'PROCESS'}</p><h2>{isId ? 'Tahapan perancangan.' : 'Design process.'}</h2></div><ol>{#each process as step, i}<li><span>0{i + 1}</span>{step}</li>{/each}</ol></section>
+	<section class="case-features process-section"><div><p class="section-index">07 / {isId ? 'CARA KERJA' : 'PROCESS'}</p><h2>{isId ? 'Langkah perancangan.' : 'Design process.'}</h2></div><ol>{#each process as step, i}<li><span>0{i + 1}</span>{step}</li>{/each}</ol></section>
 
 	<section class="project-outcome"><p class="section-index">08 / {isId ? 'STATUS PROYEK' : 'PROJECT STATUS'}</p><h2>{isId ? 'Status pengerjaan.' : 'Implementation status.'}</h2><p>{outcome}</p></section>
-	<div class="project-bottom"><a href="/#ruang-eksperimen">← {isId ? 'Kembali ke semua proyek' : 'Back to all projects'}</a><a href="/#kontak">{isId ? 'Bicarakan proyek serupa' : 'Discuss a similar project'} ↗</a></div>
+	<div class="project-bottom"><a href="/#ruang-eksperimen">← {isId ? 'Lihat proyek lain' : 'Back to all projects'}</a><a href="/#kontak">{isId ? 'Diskusikan proyek serupa' : 'Discuss a similar project'} ↗</a></div>
 </main>
