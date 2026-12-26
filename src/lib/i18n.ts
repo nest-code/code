@@ -16,10 +16,12 @@ export const copy = {
 		aboutBody: 'I enjoy understanding how things work, finding better ways to solve problems, and building software with a clear purpose. Good software helps people get things done with less friction.',
 		workIndex: '02 / SELECTED WORK', workTitle: 'Problems worth solving.', workIntro: 'A few concepts and experiments exploring practical ways to make everyday tasks easier.',
 		projects: [
-			{ category: 'Fleet operations · Simulation', title: 'TRACKFLEET', description: 'A fleet monitoring concept that brings vehicle status, route history, and trip summaries into one view.', cta: 'View case study' },
-			{ category: 'Computer vision · Simulation', title: 'AUTOCOUNT VISION', description: 'A camera review concept with vehicle detection overlays and an automatically organized count summary.', cta: 'View case study' },
-			{ category: 'Connected operations · Simulation', title: 'CHICKENHOUSE MANAGEMENT', description: 'A poultry house monitoring concept for environment readings, feed, water, and house status.', cta: 'View case study' }
-		], concept: 'SIMULATION / DEMO DATA', showcaseNote: 'These are portfolio simulations. They are not customer deployments, and no live devices or verified operational results are connected.',
+			{ category: 'Fleet operations · Simulation', title: 'TRACKFLEET', description: 'A fleet dashboard concept for vehicle status, route history, and trip summaries.', cta: 'View project' },
+			{ category: 'Computer vision · Simulation', title: 'AUTOCOUNT VISION', description: 'A camera review concept with vehicle labels and a count by vehicle type.', cta: 'View project' },
+			{ category: 'Connected operations · Simulation', title: 'CHICKENHOUSE MANAGEMENT', description: 'A poultry monitoring concept for house conditions, feed, water, and daily status.', cta: 'View project' },
+			{ category: 'Camera automation · Simulation', title: 'CAMERA FLOW', description: 'A workflow concept that records camera events and sends notifications to Telegram or WhatsApp.', cta: 'View project' },
+			{ category: 'Document records · Simulation', title: 'NOTARIS ARSIP', description: 'A searchable archive register concept for recording and finding notarial office files.', cta: 'View project' }
+		], concept: 'SIMULATION / DEMO DATA', showcaseNote: 'All five screens are portfolio demos. They are not connected to live devices, messaging services, or real office records.',
 		approachIndex: '03 / HOW I THINK', approachTitle: 'A thoughtful way to build.',
 		principles: [
 			{ title: 'Keep it simple.', description: 'Technology should make things easier to understand and use.' },
@@ -41,27 +43,29 @@ export const copy = {
 		nav: { about: 'Profil', work: 'Proyek', articles: 'Tulisan', stack: 'Keahlian', contact: 'Hubungi saya', lightTheme: 'Gunakan tema terang', darkTheme: 'Gunakan tema gelap' },
 		home: {
 		eyebrow: 'PENGEMBANG PERANGKAT LUNAK',
-		heroTitle: 'Saya merancang dan membangun perangkat lunak yang berguna.',
-		heroDescription: 'Saya membantu mengubah kebutuhan menjadi aplikasi yang mudah dipakai, proses kerja yang lebih ringkas, dan solusi yang dapat diandalkan.',
-		primaryCta: 'Lihat proyek', secondaryCta: 'Tentang saya', scroll: 'GULIR UNTUK MELIHAT', visualCaption: 'Dirancang dengan cermat.\nDibangun untuk berguna.',
-		aboutIndex: '01 / PROFIL', aboutKicker: 'Halo, saya pengembang perangkat lunak.', aboutTitle: 'Teknologi yang baik membuat pekerjaan terasa lebih mudah.',
-		aboutBody: 'Saya senang memahami kebutuhan di balik sebuah masalah, lalu mencari cara yang sederhana untuk menjawabnya. Dalam setiap proyek, saya mengutamakan tujuan yang jelas, pengalaman pengguna yang nyaman, dan hasil yang bisa diandalkan.',
-		workIndex: '02 / PROYEK', workTitle: 'Gagasan yang bisa diwujudkan.', workIntro: 'Beberapa rancangan awal yang mengeksplorasi cara membuat pekerjaan sehari-hari lebih tertata.',
+		heroTitle: 'Saya membuat aplikasi yang membantu pekerjaan sehari-hari.',
+		heroDescription: 'Saya mencari tahu kebutuhan penggunanya, merancang alurnya, lalu membangun aplikasi yang mudah dipakai.',
+		primaryCta: 'Lihat proyek', secondaryCta: 'Tentang saya', scroll: 'LIHAT PROYEK', visualCaption: 'Pahami prosesnya.\nBaru buat alatnya.',
+		aboutIndex: '01 / PROFIL', aboutKicker: 'Halo, saya pengembang perangkat lunak.', aboutTitle: 'Perangkat lunak seharusnya membantu pekerjaan.',
+		aboutBody: 'Saya suka merapikan proses yang terasa berbelit atau masih dikerjakan berulang kali. Biasanya saya mulai dengan memahami cara kerjanya, lalu mencari bagian yang bisa dibuat lebih sederhana.',
+		workIndex: '02 / PROYEK', workTitle: 'Proyek dan eksperimen.', workIntro: 'Beberapa rancangan untuk kebutuhan operasional yang berbeda.',
 		projects: [
-			{ category: 'Operasional armada · Simulasi', title: 'TRACKFLEET', description: 'Konsep pemantauan armada yang merangkum status kendaraan, riwayat rute, dan catatan perjalanan.', cta: 'Lihat studi kasus' },
-			{ category: 'Visi komputer · Simulasi', title: 'AUTOCOUNT VISION', description: 'Konsep pemantauan kamera dengan penanda deteksi kendaraan dan ringkasan hasil hitung.', cta: 'Lihat studi kasus' },
-			{ category: 'Operasional terhubung · Simulasi', title: 'CHICKENHOUSE MANAGEMENT', description: 'Konsep pemantauan kandang untuk melihat kondisi udara, suhu, pakan, air, dan status kandang.', cta: 'Lihat studi kasus' }
-		], concept: 'SIMULASI / DATA DEMO', showcaseNote: 'Ketiga proyek ini merupakan simulasi portofolio. Belum ada perangkat langsung, penerapan di pelanggan, atau hasil operasional terverifikasi.',
-		approachIndex: '03 / PENDEKATAN', approachTitle: 'Membangun dengan tujuan yang jelas.',
+			{ category: 'Operasional armada · Simulasi', title: 'TRACKFLEET', description: 'Konsep dasbor untuk melihat status kendaraan, riwayat rute, dan ringkasan perjalanan.', cta: 'Lihat proyek' },
+			{ category: 'Visi komputer · Simulasi', title: 'AUTOCOUNT VISION', description: 'Konsep pemantauan kamera dengan penanda kendaraan dan hitungan menurut jenisnya.', cta: 'Lihat proyek' },
+			{ category: 'Operasional terhubung · Simulasi', title: 'CHICKENHOUSE MANAGEMENT', description: 'Konsep pemantauan kondisi kandang, persediaan pakan, air, dan status harian.', cta: 'Lihat proyek' },
+			{ category: 'Otomatisasi kamera · Simulasi', title: 'CAMERA FLOW', description: 'Alur untuk mencatat kejadian kamera dan mengirim kabar lewat Telegram atau WhatsApp.', cta: 'Lihat proyek' },
+			{ category: 'Pencatatan dokumen · Simulasi', title: 'NOTARIS ARSIP', description: 'Konsep daftar arsip digital untuk mencatat dan mencari berkas kantor notaris.', cta: 'Lihat proyek' }
+		], concept: 'SIMULASI / DATA DEMO', showcaseNote: 'Kelima tampilan ini masih berupa demo portofolio. Belum terhubung ke perangkat, layanan pesan, atau arsip kantor sungguhan.',
+		approachIndex: '03 / CARA KERJA', approachTitle: 'Mulai dari kebutuhan yang jelas.',
 		principles: [
-			{ title: 'Utamakan kemudahan.', description: 'Buat fitur yang jelas dipahami dan nyaman digunakan.' },
-			{ title: 'Pahami masalahnya.', description: 'Cari tahu kebutuhan pengguna sebelum menentukan solusi.' },
-			{ title: 'Perhatikan kualitas.', description: 'Rancang dengan cermat dan pastikan setiap bagian bekerja semestinya.' },
-			{ title: 'Terus belajar.', description: 'Tinjau hasil pekerjaan, ambil pelajaran, lalu perbaiki pendekatan berikutnya.' }
+			{ title: 'Pahami alurnya.', description: 'Lihat dulu bagaimana pekerjaan dilakukan sekarang.' },
+			{ title: 'Kurangi langkah yang tidak perlu.', description: 'Buat alur yang singkat dan mudah diikuti.' },
+			{ title: 'Uji bagian penting.', description: 'Pastikan fungsi utama berjalan dan informasinya mudah ditemukan.' },
+			{ title: 'Perbaiki setelah dipakai.', description: 'Masukan pengguna membantu menentukan apa yang perlu dibenahi.' }
 		],
-		stackIndex: '04 / PERANGKAT', stackTitle: 'Teknologi yang saya gunakan.', stackBody: 'Berikut beberapa teknologi yang saya pelajari dan gunakan dalam eksperimen pribadi.', stackNote: 'Pilih logo untuk membuka situs resmi teknologi tersebut.',
-		articlesIndex: '05 / TULISAN', articlesTitle: 'Catatan seputar teknologi.', articlesLink: 'Baca semua tulisan', articlesEmpty: 'Tulisan terbaru akan muncul di sini.', articlesOpen: 'Buka halaman tulisan',
-		contactIndex: '06 / KONTAK', contactEyebrow: 'ADA YANG INGIN DIBANGUN?', contactTitle: 'Mari bicarakan kebutuhan Anda.', contactCta: 'Hubungi lewat WhatsApp', whatsappPhone: '+62 812-2535-3640',
+		stackIndex: '04 / TEKNOLOGI', stackTitle: 'Teknologi yang saya pelajari.', stackBody: 'Beberapa alat yang saya pakai saat membuat proyek dan mencoba gagasan baru.', stackNote: 'Logo mengarah ke situs resmi masing-masing teknologi.',
+		articlesIndex: '05 / TULISAN', articlesTitle: 'Tulisan dan catatan.', articlesLink: 'Lihat semua tulisan', articlesEmpty: 'Belum ada tulisan yang diterbitkan.', articlesOpen: 'Buka halaman tulisan',
+		contactIndex: '06 / KONTAK', contactEyebrow: 'ADA PEKERJAAN YANG INGIN DIRAPIKAN?', contactTitle: 'Ceritakan kebutuhan Anda.', contactCta: 'Chat lewat WhatsApp', whatsappPhone: '+62 812-2535-3640',
 		footer: 'Dibuat dengan rasa ingin tahu', backTop: 'Kembali ke atas', whatsappLabel: 'Hubungi saya lewat WhatsApp', whatsappMessage: 'Halo, saya menemukan situs Anda dan ingin membicarakan sebuah proyek.'
 		},
 		articles: {

@@ -13,7 +13,9 @@
 	const experiments: Experiment[] = [
 		{ slug: 'trackfleet', className: 'trackfleet-art' },
 		{ slug: 'autocount-vision', className: 'autocount-art' },
-		{ slug: 'chickenhouse-management', className: 'chickenhouse-art' }
+		{ slug: 'chickenhouse-management', className: 'chickenhouse-art' },
+		{ slug: 'camera-flow', className: 'camera-flow-art' },
+		{ slug: 'notaris-arsip', className: 'notaris-art' }
 	];
 	let selectedProject = $state('all');
 	const visibleExperiments = $derived(selectedProject === 'all' ? experiments : experiments.filter((item) => item.slug === selectedProject));
@@ -22,7 +24,7 @@
 
 <svelte:head>
 	<title>{$language === 'id' ? 'Ruang Kode — Software Engineer' : 'Ruang Kode — Software Engineer'}</title>
-	<meta name="description" content={$language === 'id' ? 'Portfolio personal Software Engineer yang membangun software praktis untuk membantu menyelesaikan masalah sehari-hari.' : 'Personal portfolio of a Software Engineer building practical software to help solve everyday problems.'} />
+	<meta name="description" content={$language === 'id' ? 'Portofolio pengembang perangkat lunak dengan proyek dan rancangan untuk membantu pekerjaan operasional.' : 'Software engineer portfolio with projects and concepts for practical operations.'} />
 	<meta property="og:title" content="Ruang Kode — Software Engineer" />
 	<meta property="og:description" content={$language === 'id' ? 'Software praktis untuk membantu menyelesaikan masalah sehari-hari.' : 'Practical software that helps solve everyday problems.'} />
 </svelte:head>
@@ -38,13 +40,13 @@
 				<a class="text-link" href="#tentang">{t.secondaryCta} <span>↓</span></a>
 			</div>
 		</div>
-		<div class="hero-visual" aria-label="Ilustrasi abstrak alur kode dan ide" role="img">
+		<div class="hero-visual" aria-label={$language === 'id' ? 'Ilustrasi proses kerja dan perangkat lunak' : 'Illustration of a workflow and software'} role="img">
 			<div class="visual-grid"></div>
 			<div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-			<div class="core"><span>idea</span><b>→</b><span>build</span></div>
-			<div class="float-card card-code"><span class="card-dot"></span> const curiosity = true;</div>
-			<div class="float-card card-stack"><span>✳</span> always learning</div>
-			<div class="visual-index">FIG. 01 <span>IDE → ITERATION</span></div>
+			<div class="core"><span>{$language === 'id' ? 'alur' : 'flow'}</span><b>→</b><span>{$language === 'id' ? 'alat' : 'tool'}</span></div>
+			<div class="float-card card-code"><span class="card-dot"></span> {$language === 'id' ? 'catat → proses → kabari' : 'record → process → notify'}</div>
+			<div class="float-card card-stack"><span>✳</span> {$language === 'id' ? 'demo proyek' : 'project demos'}</div>
+			<div class="visual-index">FIG. 01 <span>{$language === 'id' ? 'ALUR → APLIKASI' : 'FLOW → SOFTWARE'}</span></div>
 			<div class="visual-caption">{t.visualCaption}</div>
 		</div>
 		<div class="hero-bottom"><span>{t.scroll}</span><span class="scroll-line"></span><span>01 — 06</span></div>
@@ -87,8 +89,12 @@
 								<div class="mock-dashboard fleet-preview"><div class="mock-toolbar"><span class="mock-brand"><i></i> TRACKFLEET</span><span>DEMO DATA</span></div><div class="mock-dash-body"><div class="mock-sidebar"><i></i><i></i><i></i></div><div class="mock-map"><span class="map-river"></span><i class="vehicle-pin pin-one">●</i><i class="vehicle-pin pin-two">●</i><i class="vehicle-pin pin-three">●</i><b>JAMBI</b><small>BATANGHARI</small></div><div class="mock-statline"><span>ARMADA <b>24</b></span><span>BERGERAK <b>18</b></span><span>BERHENTI <b>06</b></span></div></div></div>
 							{:else if item.slug === 'autocount-vision'}
 								<div class="mock-dashboard vision-preview"><div class="mock-toolbar"><span class="mock-brand"><i></i> AUTOCOUNT VISION</span><span>DEMO FEED</span></div><div class="camera-scene"><div class="camera-road"></div><i class="car-shape car-a"></i><i class="car-shape car-b"></i><span class="detect-box detect-a">CAR · 0.96</span><span class="detect-box detect-b">MOTORCYCLE · 0.91</span><span class="camera-label">SIMULATED CAMERA VIEW</span></div><div class="vision-count"><span>KENDARAAN TERHITUNG</span><b>128</b><small>data simulasi</small></div></div>
-							{:else}
+							{:else if item.slug === 'chickenhouse-management'}
 								<div class="mock-dashboard chicken-preview"><div class="mock-toolbar"><span class="mock-brand"><i></i> CHICKENHOUSE</span><span>DEMO DATA</span></div><div class="coop-header"><div><small>KANDANG</small><b>Unit 04 <i>Normal</i></b></div><div class="coop-temp"><strong>28.4°</strong><small>SUHU</small></div></div><div class="coop-metrics"><div><small>KELEMBAPAN</small><b>68%</b><span class="mini-bar"><i style="width:68%"></i></span></div><div><small>KUALITAS UDARA</small><b>Baik</b><span class="mini-bar"><i style="width:74%"></i></span></div><div><small>PAKAN</small><b>76%</b><span class="mini-bar"><i style="width:76%"></i></span></div></div><div class="coop-footer"><i></i> DATA SIMULASI · PEMBARUAN DEMO</div></div>
+							{:else if item.slug === 'camera-flow'}
+								<div class="mock-dashboard flow-preview"><div class="mock-toolbar"><span class="mock-brand"><i></i> CAMERA FLOW</span><span>DEMO WORKFLOW</span></div><div class="flow-preview-title"><small>ALUR NOTIFIKASI</small><b>Kejadian kamera</b></div><div class="flow-preview-steps"><div><i>01</i><b>Kamera</b><small>terima kejadian</small></div><span>→</span><div><i>02</i><b>Simpan</b><small>catat data</small></div><span>→</span><div><i>03</i><b>Kirim</b><small>beri kabar</small></div></div><div class="flow-channels"><span class="telegram-mark">TG</span><b>Telegram</b><span class="whatsapp-mark">WA</span><b>WhatsApp</b><small>SIMULASI</small></div></div>
+							{:else}
+								<div class="mock-dashboard notaris-preview"><div class="mock-toolbar"><span class="mock-brand"><i></i> NOTARIS ARSIP</span><span>DATA DEMO</span></div><div class="archive-head"><div><small>DAFTAR ARSIP</small><b>Pencatatan berkas</b></div><span>+ Catat berkas</span></div><div class="archive-search">⌕ &nbsp; Cari nama atau nomor arsip</div><div class="archive-table"><div class="archive-row archive-label"><span>NOMOR</span><span>JENIS BERKAS</span><span>STATUS</span></div><div class="archive-row"><b>ARS-0241</b><span>Akta</span><i>Tersimpan</i></div><div class="archive-row"><b>ARS-0240</b><span>Surat kuasa</span><i>Ditinjau</i></div></div></div>
 							{/if}
 							<span class="concept-stamp">{t.concept}</span>
 						</div>
