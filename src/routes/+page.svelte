@@ -6,16 +6,17 @@
 	const t = $derived(copy[$language].home);
 
 	type Experiment = {
-		id: number;
+		slug: string;
 		className: string;
 	};
 
 	const experiments: Experiment[] = [
-		{ id: 0, className: 'pos-art' },
-		{ id: 1, className: 'inventory-art' },
-		{ id: 2, className: 'iot-art' },
-		{ id: 3, className: 'automation-art' }
+		{ slug: 'trackfleet', className: 'trackfleet-art' },
+		{ slug: 'autocount-vision', className: 'autocount-art' },
+		{ slug: 'chickenhouse-management', className: 'chickenhouse-art' }
 	];
+	let selectedProject = $state('all');
+	const visibleExperiments = $derived(selectedProject === 'all' ? experiments : experiments.filter((item) => item.slug === selectedProject));
 
 </script>
 
@@ -68,25 +69,30 @@
 			<div><p class="section-index">{t.workIndex}</p><h2>{t.workTitle}<span class="accent-word">.</span></h2></div>
 			<p class="section-aside">{t.workIntro}</p>
 		</div>
+		<div class="project-filter" role="group" aria-label={$language === 'id' ? 'Filter proyek' : 'Filter projects'}>
+			<button class:active={selectedProject === 'all'} type="button" onclick={() => (selectedProject = 'all')}>{$language === 'id' ? 'Semua proyek' : 'All projects'}</button>
+			{#each experiments as item}
+				{@const project = t.projects[experiments.indexOf(item)]}
+				<button class:active={selectedProject === item.slug} type="button" onclick={() => (selectedProject = item.slug)}>{project.title}</button>
+			{/each}
+		</div>
 		<div class="experiment-grid">
-			{#each experiments as item, i}
-				{@const project = t.projects[i]}
+			{#each visibleExperiments as item, i}
+				{@const project = t.projects[experiments.indexOf(item)]}
 				<article class="experiment-card">
-					<a class="experiment-link" href={whatsappUrl(`${t.whatsappMessage} — ${project.title}`)} aria-label={`${project.cta}: ${project.title}`} target="_blank" rel="noreferrer">
+					<a class="experiment-link" href={`/proyek/${item.slug}/`} aria-label={`${project.cta}: ${project.title}`}>
 						<div class="experiment-art {item.className}">
-							<div class="art-topline"><span>0{i + 1} / CONCEPT STUDY</span><span class="art-arrow">↗</span></div>
-							{#if item.id === 0}
-								<div class="pos-dashboard"><div class="mock-toolbar"><span class="mock-brand"><i></i> daily / POS</span><span>⌕ &nbsp; ⌑ &nbsp; ●</span></div><div class="pos-layout"><div class="pos-products"><small>QUICK SALE</small><div class="product-tiles"><i>☕<b>Latte</b><em>$4.50</em></i><i>🥐<b>Croissant</b><em>$3.00</em></i><i>🍵<b>Matcha</b><em>$5.00</em></i><i>🍰<b>Cheesecake</b><em>$6.00</em></i></div></div><div class="pos-receipt"><small>ORDER #1048</small><b>Current sale</b><span>Latte <i>$4.50</i></span><span>Croissant <i>$3.00</i></span><strong>Total <i>$7.50</i></strong><em>Complete sale&nbsp; →</em></div></div></div>
-							{:else if item.id === 1}
-								<div class="inventory-ui"><div class="inventory-title"><span>stock / overview</span><b>+ Add item</b></div><strong>Inventory<br />at a glance<span>.</span></strong><div class="inventory-stats"><div><small>ITEMS</small><b>128</b></div><div><small>LOW STOCK</small><b>06</b></div><div><small>ORDERS</small><b>24</b></div></div></div>
-							{:else if item.id === 2}
-								<div class="iot-dashboard"><div class="iot-heading"><span>FIELD MONITOR</span><b><i></i> LIVE</b></div><div class="iot-reading"><small>GREENHOUSE / SENSOR 04</small><strong>24.8<span>°C</span></strong><div class="sensor-wave"><i></i></div></div><div class="iot-metrics"><div><small>HUMIDITY</small><b>64%</b></div><div><small>SOIL</small><b>OPTIMAL</b></div><div><small>SYNC</small><b>NOW</b></div></div></div>
+							<div class="art-topline"><span>0{i + 1} / {$language === 'id' ? 'SIMULASI' : 'SIMULATION'}</span><span class="art-arrow">↗</span></div>
+							{#if item.slug === 'trackfleet'}
+								<div class="mock-dashboard fleet-preview"><div class="mock-toolbar"><span class="mock-brand"><i></i> TRACKFLEET</span><span>DEMO DATA</span></div><div class="mock-dash-body"><div class="mock-sidebar"><i></i><i></i><i></i></div><div class="mock-map"><span class="map-river"></span><i class="vehicle-pin pin-one">●</i><i class="vehicle-pin pin-two">●</i><i class="vehicle-pin pin-three">●</i><b>JAMBI</b><small>BATANGHARI</small></div><div class="mock-statline"><span>ARMADA <b>24</b></span><span>BERGERAK <b>18</b></span><span>BERHENTI <b>06</b></span></div></div></div>
+							{:else if item.slug === 'autocount-vision'}
+								<div class="mock-dashboard vision-preview"><div class="mock-toolbar"><span class="mock-brand"><i></i> AUTOCOUNT VISION</span><span>DEMO FEED</span></div><div class="camera-scene"><div class="camera-road"></div><i class="car-shape car-a"></i><i class="car-shape car-b"></i><span class="detect-box detect-a">CAR · 0.96</span><span class="detect-box detect-b">MOTORCYCLE · 0.91</span><span class="camera-label">SIMULATED CAMERA VIEW</span></div><div class="vision-count"><span>KENDARAAN TERHITUNG</span><b>128</b><small>data simulasi</small></div></div>
 							{:else}
-								<div class="automation-canvas"><div class="automation-top"><span>FLOW / DAILY REPORT</span><span>•••</span></div><div class="automation-nodes"><div class="automation-node trigger"><i>◷</i><small>Every day</small></div><span class="automation-link-line"></span><div class="automation-node action"><i>▤</i><small>Collect sales</small></div><span class="automation-link-line"></span><div class="automation-node action"><i>✉</i><small>Send summary</small></div></div><div class="automation-status"><i></i> Workflow ready for review</div></div>
+								<div class="mock-dashboard chicken-preview"><div class="mock-toolbar"><span class="mock-brand"><i></i> CHICKENHOUSE</span><span>DEMO DATA</span></div><div class="coop-header"><div><small>KANDANG</small><b>Unit 04 <i>Normal</i></b></div><div class="coop-temp"><strong>28.4°</strong><small>SUHU</small></div></div><div class="coop-metrics"><div><small>KELEMBAPAN</small><b>68%</b><span class="mini-bar"><i style="width:68%"></i></span></div><div><small>KUALITAS UDARA</small><b>Baik</b><span class="mini-bar"><i style="width:74%"></i></span></div><div><small>PAKAN</small><b>76%</b><span class="mini-bar"><i style="width:76%"></i></span></div></div><div class="coop-footer"><i></i> DATA SIMULASI · PEMBARUAN DEMO</div></div>
 							{/if}
 							<span class="concept-stamp">{t.concept}</span>
 						</div>
-						<div class="experiment-meta"><div><p class="experiment-category">{project.category}</p><h3>{project.title}</h3></div><span class="experiment-number">0{i + 1}</span></div>
+						<div class="experiment-meta"><div><p class="experiment-category">{project.category}</p><h3>{project.title}</h3></div><span class="experiment-number">0{experiments.indexOf(item) + 1}</span></div>
 						<p class="experiment-description">{project.description}</p>
 						<span class="experiment-cta">{project.cta} <b>→</b></span>
 					</a>

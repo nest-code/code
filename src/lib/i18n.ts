@@ -16,11 +16,10 @@ export const copy = {
 		aboutBody: 'I enjoy understanding how things work, finding better ways to solve problems, and building software with a clear purpose. Good software helps people get things done with less friction.',
 		workIndex: '02 / SELECTED WORK', workTitle: 'Problems worth solving.', workIntro: 'A few concepts and experiments exploring practical ways to make everyday tasks easier.',
 		projects: [
-			{ category: 'Sales workflow · Concept', title: 'Point of Sale', description: 'Show how a sales workflow can become more organized, from recording transactions to reviewing daily sales.', cta: 'Explore the Workflow' },
-			{ category: 'Stock operations · Concept', title: 'Inventory Management', description: 'Demonstrate ways to track stock, monitor product movement, and reduce manual recordkeeping.', cta: 'See the Approach' },
-			{ category: 'Connected devices · Concept', title: 'Simple IoT Solutions', description: 'Explore how connected devices can help collect data and make everyday monitoring easier.', cta: 'Explore the Concept' },
-			{ category: 'Workflow automation · Concept', title: 'Process Automation', description: 'Illustrate how repetitive tasks can be simplified through practical workflows and software integrations.', cta: 'View the Workflow' }
-		], concept: 'CONCEPT / PLAYGROUND', showcaseNote: 'These are early showcase concepts, not client work or production claims. Details can be replaced with verified projects as they are ready.',
+			{ category: 'Fleet operations · Simulation', title: 'TRACKFLEET', description: 'A fleet monitoring concept that brings vehicle status, route history, and trip summaries into one view.', cta: 'View case study' },
+			{ category: 'Computer vision · Simulation', title: 'AUTOCOUNT VISION', description: 'A camera review concept with vehicle detection overlays and an automatically organized count summary.', cta: 'View case study' },
+			{ category: 'Connected operations · Simulation', title: 'CHICKENHOUSE MANAGEMENT', description: 'A poultry house monitoring concept for environment readings, feed, water, and house status.', cta: 'View case study' }
+		], concept: 'SIMULATION / DEMO DATA', showcaseNote: 'These are portfolio simulations. They are not customer deployments, and no live devices or verified operational results are connected.',
 		approachIndex: '03 / HOW I THINK', approachTitle: 'A thoughtful way to build.',
 		principles: [
 			{ title: 'Keep it simple.', description: 'Technology should make things easier to understand and use.' },
@@ -39,36 +38,35 @@ export const copy = {
 		}
 	},
 	id: {
-		nav: { about: 'Tentang', work: 'Karya pilihan', articles: 'Catatan', stack: 'Teknologi', contact: 'Mari bicara', lightTheme: 'Ganti ke tema terang', darkTheme: 'Ganti ke tema gelap' },
+		nav: { about: 'Profil', work: 'Proyek', articles: 'Tulisan', stack: 'Keahlian', contact: 'Hubungi saya', lightTheme: 'Gunakan tema terang', darkTheme: 'Gunakan tema gelap' },
 		home: {
-		eyebrow: 'SOFTWARE ENGINEER',
-		heroTitle: 'Saya membangun software praktis untuk membantu menyelesaikan masalah sehari-hari.',
-		heroDescription: 'Saya mengubah ide menjadi aplikasi yang berguna, menyederhanakan proses yang rumit, dan berfokus pada solusi yang andal serta mudah digunakan.',
-		primaryCta: 'Jelajahi karya', secondaryCta: 'Kenali saya', scroll: 'GULIR UNTUK MENJELAJAH', visualCaption: 'Tenang dalam proses.\nJelas tujuannya.',
-		aboutIndex: '01 / TENTANG', aboutKicker: 'Halo, saya seorang Software Engineer.', aboutTitle: 'Teknologi seharusnya memudahkan hidup.',
-		aboutBody: 'Saya senang memahami cara kerja sesuatu, mencari cara yang lebih baik untuk memecahkan masalah, dan membangun software dengan tujuan yang jelas. Software yang baik membantu orang menyelesaikan pekerjaan dengan lebih mudah.',
-		workIndex: '02 / KARYA PILIHAN', workTitle: 'Masalah yang layak diselesaikan.', workIntro: 'Beberapa konsep dan eksperimen tentang cara praktis untuk memudahkan pekerjaan sehari-hari.',
+		eyebrow: 'PENGEMBANG PERANGKAT LUNAK',
+		heroTitle: 'Saya merancang dan membangun perangkat lunak yang berguna.',
+		heroDescription: 'Saya membantu mengubah kebutuhan menjadi aplikasi yang mudah dipakai, proses kerja yang lebih ringkas, dan solusi yang dapat diandalkan.',
+		primaryCta: 'Lihat proyek', secondaryCta: 'Tentang saya', scroll: 'GULIR UNTUK MELIHAT', visualCaption: 'Dirancang dengan cermat.\nDibangun untuk berguna.',
+		aboutIndex: '01 / PROFIL', aboutKicker: 'Halo, saya pengembang perangkat lunak.', aboutTitle: 'Teknologi yang baik membuat pekerjaan terasa lebih mudah.',
+		aboutBody: 'Saya senang memahami kebutuhan di balik sebuah masalah, lalu mencari cara yang sederhana untuk menjawabnya. Dalam setiap proyek, saya mengutamakan tujuan yang jelas, pengalaman pengguna yang nyaman, dan hasil yang bisa diandalkan.',
+		workIndex: '02 / PROYEK', workTitle: 'Gagasan yang bisa diwujudkan.', workIntro: 'Beberapa rancangan awal yang mengeksplorasi cara membuat pekerjaan sehari-hari lebih tertata.',
 		projects: [
-			{ category: 'Alur penjualan · Konsep', title: 'Point of Sale', description: 'Tunjukkan bagaimana alur penjualan dapat menjadi lebih tertata, mulai dari mencatat transaksi hingga meninjau penjualan harian.', cta: 'Jelajahi Alurnya' },
-			{ category: 'Operasional stok · Konsep', title: 'Inventory Management', description: 'Tampilkan cara melacak stok, memantau pergerakan produk, dan mengurangi pencatatan manual.', cta: 'Lihat Pendekatannya' },
-			{ category: 'Perangkat terhubung · Konsep', title: 'Simple IoT Solutions', description: 'Jelajahi bagaimana perangkat terhubung dapat mengumpulkan data dan memudahkan pemantauan sehari-hari.', cta: 'Jelajahi Konsep' },
-			{ category: 'Otomasi alur kerja · Konsep', title: 'Process Automation', description: 'Gambarkan bagaimana tugas berulang dapat disederhanakan lewat alur kerja praktis dan integrasi software.', cta: 'Lihat Alurnya' }
-		], concept: 'KONSEP / PLAYGROUND', showcaseNote: 'Ini adalah konsep showcase awal, bukan proyek klien atau klaim aplikasi produksi. Detailnya dapat diganti dengan karya nyata yang sudah terverifikasi.',
-		approachIndex: '03 / CARA BERPIKIR', approachTitle: 'Pendekatan yang penuh pertimbangan.',
+			{ category: 'Operasional armada · Simulasi', title: 'TRACKFLEET', description: 'Konsep pemantauan armada yang merangkum status kendaraan, riwayat rute, dan catatan perjalanan.', cta: 'Lihat studi kasus' },
+			{ category: 'Visi komputer · Simulasi', title: 'AUTOCOUNT VISION', description: 'Konsep pemantauan kamera dengan penanda deteksi kendaraan dan ringkasan hasil hitung.', cta: 'Lihat studi kasus' },
+			{ category: 'Operasional terhubung · Simulasi', title: 'CHICKENHOUSE MANAGEMENT', description: 'Konsep pemantauan kandang untuk melihat kondisi udara, suhu, pakan, air, dan status kandang.', cta: 'Lihat studi kasus' }
+		], concept: 'SIMULASI / DATA DEMO', showcaseNote: 'Ketiga proyek ini merupakan simulasi portofolio. Belum ada perangkat langsung, penerapan di pelanggan, atau hasil operasional terverifikasi.',
+		approachIndex: '03 / PENDEKATAN', approachTitle: 'Membangun dengan tujuan yang jelas.',
 		principles: [
-			{ title: 'Jaga tetap sederhana.', description: 'Teknologi seharusnya membuat sesuatu lebih mudah dipahami dan digunakan.' },
-			{ title: 'Selesaikan masalah yang nyata.', description: 'Pahami apa yang perlu diubah sebelum menentukan apa yang akan dibangun.' },
-			{ title: 'Bangun dengan cermat.', description: 'Perhatikan detail dan bertanggung jawab atas hasilnya.' },
-			{ title: 'Terus berkembang.', description: 'Gunakan setiap proyek untuk belajar, menyempurnakan ide, dan menemukan cara yang lebih baik.' }
+			{ title: 'Utamakan kemudahan.', description: 'Buat fitur yang jelas dipahami dan nyaman digunakan.' },
+			{ title: 'Pahami masalahnya.', description: 'Cari tahu kebutuhan pengguna sebelum menentukan solusi.' },
+			{ title: 'Perhatikan kualitas.', description: 'Rancang dengan cermat dan pastikan setiap bagian bekerja semestinya.' },
+			{ title: 'Terus belajar.', description: 'Tinjau hasil pekerjaan, ambil pelajaran, lalu perbaiki pendekatan berikutnya.' }
 		],
-		stackIndex: '04 / TOOLKIT', stackTitle: 'Teknologi yang bergerak.', stackBody: 'Cuplikan teknologi yang sedang saya jelajahi dalam eksperimen pribadi. Logo menunjukkan nama teknologi, bukan klaim pengalaman produksi.', stackNote: 'Aliran ini bersifat dekoratif. Setiap logo mengarah ke situs resmi teknologinya.',
-		articlesIndex: '05 / CATATAN', articlesTitle: 'Ide, ditulis dengan jelas.', articlesLink: 'Lihat semua catatan', articlesEmpty: 'Catatan dan artikel akan muncul di sini setelah dipublikasikan.', articlesOpen: 'Buka halaman catatan',
-		contactIndex: '06 / LANGKAH BERIKUTNYA', contactEyebrow: 'PUNYA IDE?', contactTitle: 'Mari buat sesuatu yang berguna.', contactCta: 'Chat melalui WhatsApp', whatsappPhone: '+62 812-2535-3640',
-		footer: 'Dibuat dengan rasa ingin tahu', backTop: 'Kembali ke atas', whatsappLabel: 'Hubungi saya melalui WhatsApp', whatsappMessage: 'Halo, saya melihat portfolio Anda dan ingin berdiskusi tentang sebuah proyek.'
+		stackIndex: '04 / PERANGKAT', stackTitle: 'Teknologi yang saya gunakan.', stackBody: 'Berikut beberapa teknologi yang saya pelajari dan gunakan dalam eksperimen pribadi.', stackNote: 'Pilih logo untuk membuka situs resmi teknologi tersebut.',
+		articlesIndex: '05 / TULISAN', articlesTitle: 'Catatan seputar teknologi.', articlesLink: 'Baca semua tulisan', articlesEmpty: 'Tulisan terbaru akan muncul di sini.', articlesOpen: 'Buka halaman tulisan',
+		contactIndex: '06 / KONTAK', contactEyebrow: 'ADA YANG INGIN DIBANGUN?', contactTitle: 'Mari bicarakan kebutuhan Anda.', contactCta: 'Hubungi lewat WhatsApp', whatsappPhone: '+62 812-2535-3640',
+		footer: 'Dibuat dengan rasa ingin tahu', backTop: 'Kembali ke atas', whatsappLabel: 'Hubungi saya lewat WhatsApp', whatsappMessage: 'Halo, saya menemukan situs Anda dan ingin membicarakan sebuah proyek.'
 		},
 		articles: {
-			title: 'Catatan & Artikel', description: 'Ide tentang teknologi, software, dan proses membangun hal yang berguna.', back: 'Kembali ke beranda', emptyTitle: 'Ruang untuk berbagi catatan.', emptyBody: 'Artikel yang dipublikasikan akan muncul di sini. Setiap catatan ditulis agar teknologi lebih mudah dipahami.', allNotes: 'Semua catatan',
-			notPublished: 'Artikel ini belum tersedia.'
+			title: 'Tulisan', description: 'Catatan tentang teknologi dan proses membangun perangkat lunak yang berguna.', back: 'Kembali ke beranda', emptyTitle: 'Belum ada tulisan.', emptyBody: 'Tulisan baru akan ditampilkan di halaman ini setelah diterbitkan.', allNotes: 'Semua tulisan',
+			notPublished: 'Tulisan ini belum tersedia.'
 		}
 	}
 } as const;
